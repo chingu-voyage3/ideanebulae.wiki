@@ -1,1 +1,0 @@
-This wiki is lovingly devoted to empanadas. All content here should be centered on the contribution Empanadas have made to every culture and nation across our fair globe. Sing the praises of the glorious empanadas!
