@@ -18,7 +18,7 @@ The result of having the complete, accurate, and appropriate information is that
 
 The information above should be entered by the individual that report's the issue. When the issue is resolved the Developer is responsible for describing how the issue was resolved along with any supplemental information that may be useful to other Developers if the issue should reoccur in the future.
 
-To help ensure that this information is properly captured we ask our users and developers to use the following template when creating issues for devGaido. Simply copy and paste this into new issues and then enter information about your issue in the appropriate section.
+To help ensure that this information is properly captured we ask our users and developers to use the following template when creating issues for IdeaBox. Simply copy and paste this into new issues and then enter information about your issue in the appropriate section.
 ```
 **_Issue Description & Expected Outcome:_** 
 
