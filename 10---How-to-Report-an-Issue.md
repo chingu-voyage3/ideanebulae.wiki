@@ -1,5 +1,5 @@
 # Introduction
-The IdeaBox Project team uses GitHub not only for source code management, but also for issue reporting. The purpose of the following guidelines is to provide guidance on how to report an issue. You might be asking yourself "How hard can this be?". You might be surprised to find out how often bad issue reports are actually created. Here are some examples:
+The IdeaNebulae Project team uses GitHub not only for source code management, but also for issue reporting. The purpose of the following guidelines is to provide guidance on how to report an issue. You might be asking yourself "How hard can this be?". You might be surprised to find out how often bad issue reports are actually created. Here are some examples:
 
 - "The profile screen doesn't work right. Please correct this asap."
 - "When I hit the Option-B key combination nothing happens."
@@ -18,7 +18,7 @@ The result of having the complete, accurate, and appropriate information is that
 
 The information above should be entered by the individual that report's the issue. When the issue is resolved the Developer is responsible for describing how the issue was resolved along with any supplemental information that may be useful to other Developers if the issue should reoccur in the future.
 
-To help ensure that this information is properly captured we ask our users and developers to use the following template when creating issues for IdeaBox. Simply copy and paste this into new issues and then enter information about your issue in the appropriate section.
+To help ensure that this information is properly captured we ask our users and developers to use the following template when creating issues for IdeaNebulae. Simply copy and paste this into new issues and then enter information about your issue in the appropriate section.
 ```
 **_Issue Description & Expected Outcome:_** 
 
@@ -43,20 +43,21 @@ type:feature request  ..Request for a major new feature
 type:question         ..A question to the Development Team
 type:refactor         ..Request by Developer to modify how the code currently
                         accomplishes a given function.
-type:ui/ux            ..A defect in the user interface or user experience. 
-                        These are typically style and navigation issues.
                       Priority
-priority:urgent       ..Significant impact to user requiring ASAP resolution.
+priority:must have    ..Significant impact to user requiring ASAP resolution.
                         Users are encouraged to describe the impact in the
                         issue description.
+priority:should have  ..Issue has an impact to the app that detracts from it's usefulness, but a work around exists.
+priority:nice to have ..Issue has no longterm impact to the effectiveness or value of the app, but would improve it.
                       Status
 status:on hold        ..Deferred, unable to resolve at this time.
+status:duplicate      ..Duplicate issue. Development team will add this tag along with the issue number of the original problem report, then close the duplicate issue.
                       Scope of Development Effort
-scope:small           ..Small or trivial
-scope:medium          ..Moderate 
-scope:large           ..Considerable effort required
+scope:story           ..Small or trivial unit of work
+scope:epic            ..Moderate amount of work that consists of multiple user stories and may span more than one sprint.
+scope:saga            ..Considerable effort required that consists of more than one epic and spans multiple sprints.
 ```
 Issue Type and Priority labels are to be assigned by whoever creates the issue. Status and Scope labels are maintained by the Development Team.
 
 # Examples
-The best source of examples for how issues are to be defined an labeled is the [IdeaBox Issue Log](https://github.com/Chingu-cohorts/voyage2-bears-27/issues).
+The best source of examples for how issues are to be defined an labeled is the [IdeaNebulae Issue Log](https://github.com/Chingu-cohorts/voyage2-bears-27/issues).
